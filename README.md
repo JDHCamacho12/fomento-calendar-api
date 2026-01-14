@@ -1,2 +1,2 @@
 # fomento-calendar-api
-This respository is the backen of software product
+This respository is the backend of a software product
